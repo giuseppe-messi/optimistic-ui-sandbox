@@ -1,0 +1,11 @@
+.container {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.latencyBox {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}

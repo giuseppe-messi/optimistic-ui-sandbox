@@ -1,0 +1,5 @@
+.header {
+  padding: var(--space-md);
+  color: var(--color-white);
+  flex: 0 0 auto;
+}
